@@ -26,6 +26,7 @@ new Phaser.Game({
             // Fondos
             this.load.image( "casa_puerta", "assets/imgs/fondos/casa_puerta.png");
             this.load.image( "habitacion", "assets/imgs/fondos/habitacion.png");
+            this.load.image( "rosa", "assets/imgs/fondos/rosa.png");
             
             // Capas de color
             this.load.image( "capa_roja", "assets/imgs/capas/capa_roja.png");
@@ -63,7 +64,7 @@ new Phaser.Game({
                 origen: { x: 0.5, y: 1 }, entrada: 'estirar' },
                 mei_cerca: { clave: 'mei_normal', x: 360, y: 1280, escala: 0.55,
                 origen: { x: 0.5, y: 1 }, entrada: 'estirar' },
-                mei_tarjeta: { clave: 'mei_normal', x: 360, y: 640, escala: 0.6,
+                mei_tarjeta: { clave: 'mei_normal', x: 360, y: 640, escala: 0.63,
                 origen: { x: 0.5, y: 0.5 }, entrada: 'arriba' }
                 },
               capasHablante: {
