@@ -1,0 +1,109 @@
+fondo habitacion fundido=600
+musica neutro
+Pensamientos: (Otro día más...)
+Pensamientos: (Otro día más en el que puedo hacer algo.)
+Pensamientos: (Espero conseguirlo antes de que las circunstancias cambien y pierda la oportunidad para siempre.)
+Pensamientos: (Ojalá ellos se tomen otro año más lejos de nosotros.)
+fondo casa_puerta fundido=600
+Pensamientos: (Yo quiero mucho a mis padres. Pero en este momento hay algo que mi cuerpo necesita, y siento que no puedo fallarle.)
+Pensamientos: (Incluso puede que me vuelva loco si no lo consigo.)
+Pensamientos: (Así que es mejor que mamá y papá no vuelvan todavía.)
+musica nada fundido=600
+mostrar mei = mei_molesta_1
+sacudir 200 0.012
+Mei: [color=#e63946][temblor=3]¡¡OYE TONTO!![/temblor][/color]
+mostrar mei = mei_molesta_2
+Mei: Precisamente contigo quería hablar.
+mostrar mei = mei_puchero
+Yo: ¡¡Oye!! Me has asustado.
+Yo: ¿Qué es lo que pasa?
+mostrar mei = mei_normal
+musica divertido
+Mei: ¿Me estás tomando el pelo?
+mostrar mei = mei_molesta_1
+Mei: Sabes perfectamente qué es lo que pasa.
+mostrar mei = mei_molesta_2
+Mei: Ayer te tragaste las salchichas que eran para mi desayuno.
+mostrar mei = mei_puchero
+Yo: Pero si hay muchas cosas en la despensa. Mamá y papá nos dejaron bien surtidos.
+Yo: Simplemente toma otra cosa.
+mostrar mei = mei_molesta_2
+Mei: Pero yo quería comerme esas salchichas.
+mostrar mei = mei_molesta_1
+Mei: Seguro lo hiciste a propósito.
+mostrar mei = mei_puchero
+sacudir 200 0.012
+Yo: ¿¿¡¡Qué!!??
+Yo: ¿Cómo se supone que yo iba a saber éso?
+Yo: Si tanto las querías pudiste haberme avisado.
+mostrar mei = mei_gritando
+sacudir 200 0.012
+Mei: [color=#e63946][temblor=3]¡¡NO ME IMPORTAN TUS EXCUSAS!![/temblor][/color]
+mostrar mei = mei_normal
+Mei: Aquí lo que importa es que has arruinado mi desayuno.
+mostrar mei = mei_molesta_2
+Mei: Ve a comprar más para compensarlo.
+sacudir 200 0.012
+Yo: [temblor=3]¿¿¡¡Qué!!??[/temblor]
+Yo: No voy a hacer éso. Que caprichosa eres.
+mostrar mei = mei_normal
+Mei: Mira, no te lo voy a repetir.
+mostrar mei = mei_molesta_2
+Mei: Si no lo haces, le diré a mamá y papá lo que tienes escondido bajo el colchón.
+sacudir 200 0.012
+Yo: [temblor=3]¡¡Tramposa!![/temblor]
+Yo: ¿Realmente te importan esas salchichas o sólo quieres molestarme?
+mostrar mei = mei_juguetona
+Mei: ¿Quieres arriesgarte a averiguarlo?
+mostrar mei = mei_gritando
+sacudir 1000 0.012
+Mei: [color=#e63946][temblor=3]¡¡VE A COMPRARLAS AHORA!![/temblor][/color]
+¿Quieres obedecer a Mei?
+- Okey, está bien. (Ir a comprar)
+    mostrar mei = mei_normal
+    Mei: Muy bien, así me gusta.
+- Tú no me gobiernas. (Negarse)
+    mostrar mei = mei_molesta_1
+    musica nada fundido=500
+    Mei: Entonces sufre las consecuencias.
+    mostrar mei = mei_gritando
+    sacudir 1000 0.012
+    Mei: [color=#e63946][temblor=3]¡¡TOOOOOONTOOO!![/temblor][/color]
+    quitar mei
+    fondo nada
+    sonido telefono
+    esperar 4000
+    => game_over_1
+- Ya estoy harto de tí (Tocar pechos de Mei)
+    mostrar mei = mei_puchero
+    musica nada fundido=500
+    Yo: Mei... Sinceramente ya estoy cansado de esa actitud...
+    Yo: Voy a tener que castigarte.
+    mostrar mei = mei_normal
+    Mei: ¿Qué?
+    Yo: Sí, definitivamente haré éso...
+    mostrar mei = mei_molesta_1
+    Mei: ¿De qué hablas? Te pusiste muy raro.
+    mostrar mei = mei_normal
+    Mei: Sinceramente me estás asustando.
+    sonido pasos
+    esperar 2500
+    quitar mei
+    mostrar mei_cerca = mei_nerviosa
+    Mei: ¿Por qué te has acercado tanto?
+    Agarras a Mei de sus hombros.
+    mostrar mei_cerca = mei_asustada
+    Mei: ¿Qué estás haciendo?
+    Yo: Lo que siempre he querido hacerte...
+    Yo: Tus lindos pechos nunca dejan de apuntarme con esos pezones.
+    mostrar mei_cerca = mei_nerviosa
+    Mei: ¿Q-qué demonios estás diciendo? Soy tu hermana menor. No puedes hablarme así.
+    Yo: Es tu culpa por ser la hermana menor más linda y sexy del mundo.
+    mostrar mei_cerca = mei_asustada
+    Mei: Mira... No tienes que ir a hacer la compra si no quieres. Puedo ir yo sin...
+    Agarras los pechos de Mei...
+    => agarrar_pechos
+mostrar mei = mei_molesta_2
+Mei: No te vayas a tardar. No quiero hacer esperar a Shiki por tu culpa.
+
+

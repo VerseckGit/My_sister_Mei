@@ -1,0 +1,44 @@
+quitar mei_cerca
+fondo nada fundido=500
+mostrar mei_tarjeta = mei_tocando_pechos
+esperar 2000
+*Sientes cómo un calor intenso recorre tu cuerpo, desde el centro hasta tus pies y la cabeza.*
+*Te sientes muy nervioso y a la vez muy excitado*
+sacudir 200 0.012
+Yo: [temblor]¡¡Son bellísimos!![/temblor] 
+Yo: Aún están madurando, pero me encanta como se ven.
+Mei: ¿¿Qué estás haciendo?? Ésto es una locura.
+Yo: ¡¡Dios!! El tacto es hermoso. Mucho mejor de lo que imaginaba.
+Mei: ¿Por qué me haces ésto?
+Yo: Me has estado estresando todos estos años con tu actitud.
+Yo: Ahora tienes que ayudarme a liberar todo ese estrés acumulado.
+Yo: ¿Sabías que tocar unos pechos te puede salvar la vida?
+Mei: No seas ridículo, ¿Sí entiendes la gravedad de ésto?
+Yo: Ya no me importa nada, haz lo que quieras después.
+Yo: Lo único que me importa ahora es tocar tus lindos pechos.
+Yo: Dile a nuestros padres si quieres.
+Mei: Enserio, estoy muy nerviosa. Te has vuelto totalmente loco. Ya suéltame.
+Mei: Se supone que como mi hermano mayor tienes que protegerme, no hacerme estas cosas.
+Yo: Como hermano mayor, tengo derecho total a disfrutar de los pechos de mi linda hermanita.
+Mei: Estás enfermo...
+Yo: Sí, estoy enfermo por tu culpa.
+Yo: Siempre me estás excitando con tus lindos pezones.
+Mei: ¿D-de qué hablas? Nunca le he hecho a propósito.
+Mei: No tenía idea de que te excitaban tanto.
+Yo: Sí claro, dudo que una chica de tu edad sea tan inocente.
+Mei: Hablo enserio, esa nunca fué mi intención.
+Yo: Cómo sea. Tus pechos son todos míos ahora mismo.
+Yo: Ésto es lo que te mereces por ser una hermanita tan molesta y sexy.
+Mei: Está bien, digamos me lo merezco. Pero ya tocaste demasiado.
+Mei: Ya suéltame, por favor.
+Mei: Aún estoy dispuesta a perdonarte y a olvidar ésto. 
+Mei: Si me sueltas ahora, prometo no decir nada.
+¿Quieres dejar de tocar a Mei?
+- No (Apretar aún más sus pechos)
+    Yo: Ya no tengo perdón de Dios, disfrutaré lo más que pueda.
+    mostrar mei_tarjeta = mei_tocando_pechos_3
+    sacudir 200 0.012
+    Mei: [temblor] ¡¡Ouch!! [/temblor]
+    Mei: Oye, mis pechos no son pelotas de goma. Me duele si los aprietas así.
+- Sí (Dejarla en paz y pedir perdón)
+    Yo: ¿Qué estoy haciendo? definitivamente soy un mounstruo.
