@@ -63,7 +63,7 @@ new Phaser.Game({
                 origen: { x: 0.5, y: 1 }, entrada: 'estirar' },
                 mei_cerca: { clave: 'mei_normal', x: 360, y: 1280, escala: 0.55,
                 origen: { x: 0.5, y: 1 }, entrada: 'estirar' },
-                mei_tarjeta: { clave: 'mei_normal', x: 360, y: 640, escala: 0.55,
+                mei_tarjeta: { clave: 'mei_normal', x: 360, y: 640, escala: 0.6,
                 origen: { x: 0.5, y: 0.5 }, entrada: 'arriba' }
                 },
               capasHablante: {
