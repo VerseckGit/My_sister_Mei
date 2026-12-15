@@ -1,7 +1,8 @@
 quitar mei_cerca
 fondo nada fundido=500
-fondo casa_puerta
+musica error
 mostrar mei_tarjeta = mei_tocando_pechos
+fondo casa_puerta
 esperar 2000
 *Sientes cómo un calor intenso recorre tu cuerpo, desde el centro hasta tus pies y la cabeza.*
 *Te sientes muy nervioso y a la vez muy excitado*

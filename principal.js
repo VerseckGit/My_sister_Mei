@@ -54,6 +54,7 @@ new Phaser.Game({
       // Musica
       this.load.audio("divertido", "assets/audio/musica/divertido.mp3");
       this.load.audio("neutro", "assets/audio/musica/neutro.mp3");
+      this.load.audio("error", "assets/audio/musica/error.mp3");
 
       LectorNovela.cargar(this, ESCENAS);
     },
