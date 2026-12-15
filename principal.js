@@ -1,4 +1,4 @@
-const ESCENAS = ["inicio", "game_over_1", "agarrar_pechos"]; // un archivo escenas/NOMBRE.novela por cada una
+const ESCENAS = ["inicio", "game_over_1", "game_over_2", "agarrar_pechos"]; // un archivo escenas/NOMBRE.novela por cada una
 new Phaser.Game({
   type: Phaser.AUTO,
   width: 720,
@@ -32,6 +32,10 @@ new Phaser.Game({
         "mei_tocando_pechos_3",
         "assets/imgs/tarjetas/tocando_pechos_3.png"
       );
+      this.load.image(
+        "mei_tocando_pechos_4",
+        "assets/imgs/tarjetas/tocando_pechos_4.png"
+      );
 
       // Fondos
       this.load.image("casa_puerta", "assets/imgs/fondos/casa_puerta.png");
@@ -43,6 +47,7 @@ new Phaser.Game({
 
       // Sonidos
       this.load.audio("tecleo", "assets/audio/sonidos/tecleo_maquina.wav");
+      this.load.audio("voz", "assets/audio/sonidos/voz.wav");
       this.load.audio("telefono", "assets/audio/sonidos/telefono.mp3");
       this.load.audio("pasos", "assets/audio/sonidos/pasos.mp3");
 
@@ -71,8 +76,8 @@ new Phaser.Game({
           cadaCuantasLetrasSuena: 2, // 1 = en todas las letras; 2 o 3 suena menos pesado
           voces: {
             Mei: { detune: 300, volumen: 0.2, variacion: 80 }, // más aguda
-            Yo: { detune: -400, volumen: 0.2, variacion: 80 }, // más grave y con variación al azar
-            Pensamientos: { detune: -400, volumen: 0.2, variacion: 80 }, // más grave y con variación al azar
+            Yo: { detune: -600, volumen: 0.2, variacion: 80 }, // más grave y con variación al azar
+            Pensamientos: { detune: -600, volumen: 0.2, variacion: 80 }, // más grave y con variación al azar
           },
         },
         imagenes: {
